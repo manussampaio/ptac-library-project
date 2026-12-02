@@ -1,14 +1,16 @@
-import './App.css'
-import CrudLivros from './components/CrudLivros.jsx'
+import "./App.css";
+import CrudLivros from "./components/CrudLivros.jsx";
 
-function App() {
-
-
+export default function App() {
   return (
-    <>
-      <CrudLivros />
-    </>
-  )
+    <div className="pagina">
+      <main className="app">
+        <header className="cabecalho">
+          <h1>Biblioteca</h1>
+          <span>PTAC4 | acervo de livros</span>
+        </header>
+        <CrudLivros />
+      </main>
+    </div>
+  );
 }
-
-export default App
