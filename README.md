@@ -12,7 +12,7 @@ Além do CRUD de livros, o front tem páginas extras que exploram o restante da 
 API Express própria, feita no PTAS3 (MongoDB).
 
 - **Base URL:** `http://localhost:3333`
-- **Repositório da API:** `COLE AQUI O LINK DO REPOSITÓRIO DA API` (ou pasta `server/` neste repositório)
+- **Repositório da API:** `https://github.com/manussampaio/library-api-rest`
 - **CORS:** liberado para `http://localhost:5173`
 - As listas voltam como **array direto** (sem envelope `{ data, meta }`) e as rotas não usam o prefixo `/api/v1`.
 
