@@ -10,7 +10,7 @@ body,
 body {
   margin: 0;
   font-family: system-ui, sans-serif;
-  background: #ffb8ee;
+  background: #ffb5c0;
   color: #a8004f;
 }
 
@@ -24,6 +24,10 @@ body {
   flex-direction: column;
   margin: 0;
   gap: 0;
+}
+
+.app > .lista {
+  padding: 24px 0;
 }
 
 .conteudo {
@@ -42,6 +46,7 @@ body {
   border-bottom: 4px solid #ff62be;
   border-radius: 0;
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   gap: 20px;
   justify-content: space-between;
@@ -116,6 +121,7 @@ button:disabled {
 .lista h2 {
   margin: 0 0 20px;
   font-size: 16px;
+  color: #a8004f;
 }
 .lista > input[type="search"] {
   width: 50%;
@@ -159,4 +165,28 @@ article button {
   .cartoes {
     grid-template-columns: 1fr;
   }
+}
+select {
+  padding: 10px;
+  border: 2px solid #bf0049;
+  border-radius: 6px;
+  color: #a8004f;
+  margin-bottom: 24px;
+}
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-left: auto;
+  align-self: center;
+}
+.menu button {
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+.menu button.ativo {
+  background: #ffffff;
+  color: #bf0049;
+  border-color: #ffffff;
 }
